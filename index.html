@@ -15,7 +15,7 @@ function report(...args){
  console.log(...args)
  const s=args.join(' ')
  if(s.includes('WORLD_READY')){
- ready=true;msg.textContent='ออกสำรวจ 3 จุด เริ่มที่ซุ้มวัดนางแล';btn.hidden=false;bar.hidden=true
+ document.title='บ้านเฮา • บ้านนางแล ลำปาง';ready=true;msg.textContent='ออกสำรวจ 3 จุด เริ่มที่ซุ้มวัดนางแล';btn.hidden=false;bar.hidden=true
  btn.onclick=()=>{q('main').hidden=true;canvas.focus()}
  }else if(s.includes('DEM tiles'))msg.textContent='กำลังสร้างถนนในบ้านนางแล'
  else if(s.includes('ROAD sections'))msg.textContent='กำลังสร้างวัด กาด และทุ่งนา'
@@ -39,6 +39,7 @@ async function launch(){
  window.fetch=(file,opts)=>file==='godot.wasm'?unpack('core','application/wasm'):file==='godot.pck'?unpack('map','application/octet-stream'):original(file,opts)
  const engine=new Engine({canvas,executable:'godot',canvasResizePolicy:0,focusCanvas:false,persistentPaths:[],onPrint:report,onPrintError:console.error.bind(console)})
  await engine.startGame()
+ document.title='บ้านเฮา • บ้านนางแล ลำปาง'
  window.fetch=original
 }
 launch().catch(fail)
