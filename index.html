@@ -1,11 +1,11 @@
-<!doctype html><html lang="th"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lampang Roads • ปงยางคก</title>
+<!doctype html><html lang="th"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>บ้านเฮา • บ้านนางแล ลำปาง</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#101d24;color:#faf8ed;font:16px/1.6 Tahoma,sans-serif;overflow:hidden}canvas{position:absolute;inset:0;margin:auto;width:min(100vw,177.7778vh);height:min(56.25vw,100vh);outline:none}main{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:8vw;background:linear-gradient(90deg,#0c1929fa,#172334ad 45%,#18232933),url(road.jpg) center/cover}main[hidden]{display:none}h1{font:bold clamp(44px,8vw,114px)/.91 Arial;margin:20px 0;letter-spacing:-.065em}b{color:#ffbd57;letter-spacing:.19em;font-size:14px}span{color:#ffbd57}progress{width:min(400px,80vw);height:9px;accent-color:#ffbd57}p{margin:12px 0}small{color:#d2dbe4}a{color:white}footer{position:absolute;bottom:5%;font-size:13px}button{background:#ffbd57;color:#101d24;border:0;border-radius:6px;padding:12px 26px;font:bold 17px Tahoma;cursor:pointer}@media(max-height:470px){main{padding:3vw}h1{font-size:40px;margin:8px 0}footer{right:3%}p{margin:5px 0}}
-</style>
+*{box-sizing:border-box}body{margin:0;background:#101d24;color:#faf8ed;font:16px/1.6 Tahoma,sans-serif;overflow:hidden}canvas{position:absolute;inset:0;margin:auto;width:min(100vw,177.7778vh);height:min(56.25vw,100vh);outline:none}main{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:8vw;background:linear-gradient(90deg,#0e241ff5,#142c26bf 36%,#142a2420 77%),url(nang.jpg) center/cover}main[hidden]{display:none}h1{font:bold clamp(44px,8vw,114px)/.91 Arial;margin:20px 0;letter-spacing:-.065em}b{color:#ffbd57;letter-spacing:.19em;font-size:14px}span{color:#ffbd57}progress{width:min(400px,80vw);height:9px;accent-color:#ffbd57}p{margin:12px 0}small{color:#d2dbe4}a{color:white}footer{position:absolute;bottom:5%;font-size:13px}button{background:#ffbd57;color:#101d24;border:0;border-radius:6px;padding:12px 26px;font:bold 17px Tahoma;cursor:pointer}@media(max-height:470px){main{padding:3vw}h1{font-size:40px;margin:8px 0}footer{right:3%}p{margin:5px 0}}
+h1{line-height:1.22;letter-spacing:0;font-family:Tahoma,sans-serif;margin:12px 0}h1 span{font-size:.61em;display:block}b{letter-spacing:.04em}button{box-shadow:0 4px 20px #09191255}button:hover{background:#ffd993}footer a{text-shadow:0 1px 4px black}main{overflow-y:auto} @media(max-height:490px){footer{position:static}main{justify-content:safe center}p{font-size:13px}}</style>
 <canvas id="canvas" width="896" height="504" tabindex="0" oncontextmenu="return false"></canvas>
-<main><b>ปงยางคก &nbsp; / &nbsp; ห้างฉัตร &nbsp; • &nbsp; ลำปาง</b><h1>LAMPANG<br><span>ROADS</span></h1>
+<main><b>หมู่ ๑๓ &nbsp; • &nbsp; ปงยางคก &nbsp; / &nbsp; ห้างฉัตร &nbsp; • &nbsp; ลำปาง</b><h1>บ้านเฮา<br><span>บ้านนางแล</span></h1>
 <progress max="31" value="0"></progress><p id="state">กำลังโหลดเกม 3D</p><button hidden>เข้าเกม</button>
-<p>W A S D &nbsp; เดิน / ขับ &nbsp; · &nbsp; E (ำ) &nbsp; ขึ้นลงรถ &nbsp; · &nbsp; M &nbsp; แผนที่ · P พิกัด<br><small>C เปลี่ยนกล้อง &nbsp; · &nbsp; Q มองหลัง &nbsp; · &nbsp; Space เบรก &nbsp; · &nbsp; G กราฟิก &nbsp; · &nbsp; Esc ปล่อยเมาส์ &nbsp; · &nbsp; R กลับจุดเริ่ม</small></p>
+<p>WASD เดิน / ขับ &nbsp; · &nbsp; F สำรวจ &nbsp; · &nbsp; E (ำ) &nbsp; ขึ้นลงรถ &nbsp; · &nbsp; M &nbsp; แผนที่ · P พิกัด<br><small>C เปลี่ยนกล้อง &nbsp; · &nbsp; Q มองหลัง &nbsp; · &nbsp; Space เบรก &nbsp; · &nbsp; G กราฟิก &nbsp; · &nbsp; Esc ปล่อยเมาส์ &nbsp; · &nbsp; R กลับจุดเริ่ม</small></p>
 <footer><a href="credits.txt" target="_blank" rel="noopener">CBR650R © VTX · CC BY-NC-SA 4.0  /  เครดิตเกมและแผนที่</a></footer></main>
 <script>const parts={"core":14,"map":17}</script><script src="godot.js"></script><script>
 const q=s=>document.querySelector(s), msg=q('#state'),bar=q('progress'),btn=q('button'),canvas=q('canvas')
@@ -15,10 +15,10 @@ function report(...args){
  console.log(...args)
  const s=args.join(' ')
  if(s.includes('WORLD_READY')){
- ready=true;msg.textContent='ส่งของ 6 จุด รับ ฿600 • ใช้เมาส์และคีย์บอร์ด';btn.hidden=false;bar.hidden=true
+ ready=true;msg.textContent='ออกสำรวจ 3 จุด เริ่มที่ซุ้มวัดนางแล';btn.hidden=false;bar.hidden=true
  btn.onclick=()=>{q('main').hidden=true;canvas.focus()}
- }else if(s.includes('DEM tiles'))msg.textContent='กำลังสร้างถนนในปงยางคก'
- else if(s.includes('ROAD sections'))msg.textContent='กำลังวางบ้านและต้นไม้'
+ }else if(s.includes('DEM tiles'))msg.textContent='กำลังสร้างถนนในบ้านนางแล'
+ else if(s.includes('ROAD sections'))msg.textContent='กำลังสร้างวัด กาด และทุ่งนา'
  else if(s.includes('STREET homes'))msg.textContent='กำลังเตรียมรถและตัวละคร'
 }
 async function launch(){
@@ -28,7 +28,7 @@ async function launch(){
  bar.max=parts.core+parts.map
  async function unpack(key,type){
  const blocks=await Promise.all(Array.from({length:parts[key]},async(_,i)=>{
- const res=await original((key==='map'?'geo':key)+i+'.bin')
+ const res=await original((key==='map'?'baan':key)+i+'.bin')
  if(!res.ok)throw Error('HTTP '+res.status)
  const data=await res.arrayBuffer();bar.value++;msg.textContent='กำลังโหลดเกม  '+Math.round(bar.value/bar.max*100)+'%'
  if(bar.value===bar.max)msg.textContent='กำลังสร้างภูมิประเทศลำปาง'
