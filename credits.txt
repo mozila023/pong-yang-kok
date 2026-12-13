@@ -148,3 +148,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Nang Lae village-scale edition • 1120 m × 520 m playable area, artistic boundaries.
+Weir location from Lampang PAO and Chiang Mai University, WLP12041301 (UTM 47N 540515 2023144) https://watercenter.scmc.cmu.ac.th/weir/lampang/pdf/WLP12041301
+Road and western drain geometry clipped from OpenStreetMap, bridge references https://www.openstreetmap.org/way/365960125 and https://www.openstreetmap.org/way/365960119
+Mae Hao course, eastern crossing, irrigation branch, hills, public facilities, architectural models, vegetation and widths are illustrative. Not for navigation.
+Fern 02 and Shrub 02, Poly Haven CC0, resized textures.
