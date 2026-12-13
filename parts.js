@@ -1,0 +1,1 @@
+const parts={"core":14,"map":11}
