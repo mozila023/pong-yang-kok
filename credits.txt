@@ -12,7 +12,21 @@ Cesium Man skeleton and walk animation adapted with original replacement meshes,
   Retrieved via https://github.com/RicardoDiTilia/fordVision/blob/91a886e08919830bf16aaa977795185153809da3/public/models/ford_ranger_raptor.glb
 - https://creativecommons.org/licenses/by/4.0/ . Both cars re-exported with corrected orientation, wheel pivots, paint and material changes. Ranger geometry simplified and normals adjusted. No endorsement implied.
 
-Both car meshes simplified further for the browser. Motorcycle generated in Godot.
+Both car meshes simplified further for the browser. Bench, clay planter, wooden crate and Calathea orbifolia from Poly Haven (CC0), textures resized for the web.
+
+Model Information:
+* title:	Honda CBR650R
+* source:	https://sketchfab.com/3d-models/honda-cbr650r-b9ec190f902d4180aa527659af3f5089
+* author:	VTX (https://sketchfab.com/VTX_car)
+
+Model License:
+* license type:	CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions must have the same license.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Honda CBR650R" (https://sketchfab.com/3d-models/honda-cbr650r-b9ec190f902d4180aa527659af3f5089) by VTX (https://sketchfab.com/VTX_car) licensed under CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+CBR650R edits: adapted scale, orientation, paint, mesh simplification, textures and wheel pivots. Adapted model distributed under the same Creative Commons BY-NC-SA 4.0 license https://creativecommons.org/licenses/by-nc-sa/4.0/.
+
 Noto Sans Thai
 Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai)
 
