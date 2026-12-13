@@ -4,7 +4,7 @@ Mapzen Terrain Tiles https://registry.opendata.aws/terrain-tiles/
 Contains modified ESA WorldCover data (2021) by ESA WorldCover consortium, CC BY 4.0 https://esa-worldcover.org/
 Poly Haven (CC0) https://polyhaven.com/ • asphalt_02, grass_path_2, wood_planks_grey, clay_roof_tiles, concrete_floor_worn_001, aerial_grass_rock, island_tree_01, white_plaster_rough_01, weathered_planks, worn_corrugated_iron and related textures resized for web.
 Cesium Man © 2017 Cesium, CC BY 4.0 https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CesiumMan
-Cesium logo © 2015 Cesium. Pose and scale adapted in game.
+Cesium Man skeleton and walk animation adapted with original replacement meshes, materials, scales and riding poses for the player and villagers.
 ## HD fleet
 - 2005 Ford Mustang GT by Ricy (https://sketchfab.com/ngon_3d), CC BY 4.0 per glTF metadata. https://sketchfab.com/3d-models/2005-ford-mustang-gt-26b6b60cf2804370ac3c64424242dc1f
   Retrieved via https://github.com/nesdesignco/FormDrive/blob/e2f861630035385adacd1c5fcdeae5258557cce6/public/models/mustang-2005.glb
